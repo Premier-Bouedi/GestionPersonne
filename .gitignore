@@ -1,0 +1,49 @@
+# Fichiers et dossiers à ignorer
+
+# Fichiers de configuration locale
+.env
+.env.local
+.env.*.local
+
+# Cache et fichiers temporaires
+*.cache
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE et éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+
+# Dépendances (si vous utilisez Composer)
+vendor/
+composer.lock
+
+# Résultats de test
+phpunit.xml
+coverage/
+.phpunit.result.cache
+
+# Fichiers de session PHP
+session/
+tmp/
+
+# Cache des assets
+public/cache/
+public/uploads/
+
+# Fichiers d'OS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
